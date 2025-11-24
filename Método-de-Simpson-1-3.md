@@ -33,3 +33,10 @@ Esta función es de orden superior ya que recibe otra función como parámetro
 Calcula el error absoluto entre el valor esperado y el obtenido
 
 ## Resultados
+
+| Nº | Resultado | Esperado | Error |
+|----|-----------|----------|--------|
+| 1  | 7.3333    | 7.33     | 0.0033 |
+| 2  | 8.0       | 8.0      | 0      |
+| 3  | 4.6667    | 3.333    | 1.3337 |
+
