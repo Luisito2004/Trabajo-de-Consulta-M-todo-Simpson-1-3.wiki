@@ -12,7 +12,7 @@ El método aproxima una integral definida usando:
 ## Función integración 
 Scala
 
-<img width="728" height="125" alt="image" src="https://github.com/user-attachments/assets/00e64008-9f68-4bc0-973d-0eb7f269bbc2" />
+<img width="660" height="108" alt="image" src="https://github.com/user-attachments/assets/a732e70b-9898-47b7-b518-4d99c8f217a0" />
 
 * f: funcion a integrar
 * a: limite inferior
@@ -24,3 +24,4 @@ Esta función es de orden superior ya que recibe otra función como parámetro
 
 ## Funcion error
 
+<img width="543" height="80" alt="image" src="https://github.com/user-attachments/assets/3f89d869-4025-4dee-bf6b-c2903fb687f0" />
