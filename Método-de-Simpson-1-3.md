@@ -6,7 +6,11 @@ Se creo una función de orden superior que recibe otra función como parámetro 
 El método aproxima una integral definida usando:
 
 
-<img width="541" height="109" alt="image" src="https://github.com/user-attachments/assets/b6ffe729-adf0-42a4-ba63-8b360e0543ca" />
+<img width="350" height="83" alt="image" src="https://github.com/user-attachments/assets/7329e3fe-1c34-42f7-afc8-b3dc2a32b86a" />
+
+En donde:
+
+<img width="240" height="58" alt="image" src="https://github.com/user-attachments/assets/faddb4cf-badf-4922-a9b3-6ec5e5b04c09" />
 
 
 ## Función integración 
