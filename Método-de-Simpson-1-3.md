@@ -43,3 +43,6 @@ Calcula el error absoluto entre el valor esperado y el obtenido
 | 5  | 1.71886   | 1.71828  | 0.00058 |
 | 6  | 0.82885   | 0.828427 | 0.00042 |
 | 7  | 0.78333   | 0.785398 | 0.00206 |
+
+## Conclusión
+El método de Simpson 1/3 ofrece buenas aproximaciones. La función implementada es flexible porque acepta cualquier función como parámetro y el calculo de error permite evaluar la precisión de cada aproximación 
