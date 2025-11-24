@@ -25,3 +25,7 @@ Esta función es de orden superior ya que recibe otra función como parámetro
 ## Funcion error
 
 <img width="543" height="80" alt="image" src="https://github.com/user-attachments/assets/3f89d869-4025-4dee-bf6b-c2903fb687f0" />
+
+Calcula el error absoluto entre el valor esperado y el obtenido
+
+## Resultados
